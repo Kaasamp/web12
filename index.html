@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raka Store</title>
+    <style>
+              body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    align-items: center;
+    }
+    
+     .nama-store {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    }
+      
+      .navbar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    
+    background-color: Pink; 
+    padding: 20px 10%; 
+    border-bottom: 1px solid #ddd; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); 
+    }
+    
+    .nav-menu a {
+    text-decoration: none; 
+    color: #555;
+    margin-left: 25px; 
+    font-size: 24px;
+    padding: 5px 0;
+    transition: color 0.3s;
+    }
+      
+      .product {
+        width: 150%;
+        max-width: 750px;
+        background: #fff;
+        padding: 20px;
+        margin: 30px auto;
+        border-radius: 15px;
+        box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: transform 0.5 ease-out;
+     }
+     
+     .product:hover {
+       transform: scale(1.03);
+       cursor: pointer;
+     }
+
+    .product img {
+       width: 75%;
+       border-radius: 10px;
+   }
+   
+   .h2 {
+     font-size: 20px;
+   }
+     
+    .price {
+      font-weight: bold;
+      font-size: 20px;
+      margin: 10px 0;
+      display: block;
+    }
+    
+    .product button {
+      width: 25%;
+      padding: 10px 5px;
+      margin-top: 5px;
+      background-color: white;
+      color: black;
+      font-weight: bold;
+      font-size: 19px;
+      border-radius: 10px;
+    }
+    
+    p {
+      text-align: center;
+    }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="nama-store">Raka Store</span>
+        </div>
+        
+        <nav class="nav-menu">
+            <a href="#">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="animasi login.html">Promo</a>
+            <a href="https://wa.me/6283114538179">Kontak Kami</a>
+        </nav>
+    </header>
+
+  <div class="product-list">
+    <div class="product">
+      <img src="https://static.bmdstatic.com/pk/product/LENOVO-ThinkPad-X1-Carbon-Gen-12-Core-Ultra-7-165U-32GB-1TB-SSD-Win-11-Pro-21KC007XID--Black-Paint-8a3bf1ad1f974f42984f871f83608ac1_large.jpg" alt="Produk 1"><div class="product-info">
+        <h2>ThinkPad X1 Carbon G12 Black O3</h2>
+        <p>Laptop premium dengan desain tipis, performa cepat, dan daya tahan tinggi.</p>
+        <span class="price">Rp 35.300.000</span>
+        <button type="buttom" onclick="alert ( 'Produk telah di beli!' ) ">Beli Sekarang</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tokozoom.com/assets/img/produk/e63b72a7955cd94be9ca0a595f5b3776.jpg" alt="Produk 2">
+      <div class="product-info">
+        <h2>ACER ASPIRE 5 A515-45-R3TY/AMD RYZEN 5-5500U/8GB/SSD512GB/15.6</h2>
+        <p>Nyaman dipakai sehari-hari, cocok untuk coding dan game.</p>
+        <span class="price">Rp 9.667.000</span>
+        <button type="buttom" onclick="alert ( 'Produk telah di beli!' ) ">Beli Sekarang</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://global.pro.infinixmobility.com/media/wysiwyg/inbook_inbookx2_base1.png" alt="Produk 3">
+      <div class="product-info">
+        <h2>Infinix INbook X2 Gen11</h2>
+        <p>cocok untuk sekolah atau kerja.</p>
+        <span class="price">Rp 5.999.000</span>
+        <button type="buttom" onclick="alert ( 'Produk telah di beli!' ) ">Beli Sekarang</button>
+      </div>
+    </div>
+    
+    <p>© 2025 Raka Store. Semua Hak Dilindungi Oleh Kelompok Kriminal.</p>
+</body> 
+</html>
